@@ -10,6 +10,9 @@
 !.yarn/releases
 !.yarn/versions
 
+# Infrastructure dependencies
+infrastructure/node_modules/
+
 # testing
 /coverage
 
